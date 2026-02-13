@@ -1,0 +1,36 @@
+name: EsteganoApp
+description: "App de Esteganografía de Videos."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Para seleccionar videos
+  image_picker: ^1.0.7
+  # Para saber donde guardar archivos
+  path_provider: ^2.1.2
+  # Para permisos (Android 13+)
+  permission_handler: ^11.3.0
+  gal: ^2.3.0  # almacenamiento local
+  encrypt: ^5.0.3  # cifrado de datos
+  flutter_lints: ^6.0.0
+  # Agrega esta línea:
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png" 
+  min_sdk_android: 21 # Opcional
